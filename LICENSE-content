@@ -1,0 +1,29 @@
+# Content license: CC BY 4.0
+
+All **content** in this repository is licensed under the Creative Commons
+Attribution 4.0 International license (CC BY 4.0).
+
+Content means: the incident library (`incidents/`), the bait test fixtures
+(`tests/` fixture files), the guardrail recipes narrative (`guardrails/`),
+and all documentation including the README files.
+
+Code (the Python scripts in `audit/` and `daily-check/`) is licensed
+separately under Apache-2.0 — see `LICENSE`.
+
+- Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+- Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+## What this means
+
+You are free to share and adapt this content for any purpose, even
+commercially, as long as you give appropriate credit: name the project
+("Afternoon Audit" by Alexey Grigorev), link to this repository and to the
+CC BY 4.0 license, and indicate if you made changes.
+
+## Suggested attribution
+
+> Adapted from "Afternoon Audit" by Alexey Grigorev
+> (https://github.com/alexeygrigorev/afternoon-audit), licensed CC BY 4.0
+> (https://creativecommons.org/licenses/by/4.0/).
+
+Copyright 2026 Alexey Grigorev.

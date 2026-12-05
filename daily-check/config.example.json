@@ -1,0 +1,17 @@
+{
+  "_comment": "Copy to config.json (git-ignored) for live runs. Demo mode needs no config.",
+  "endpoint": "https://YOUR-PROVIDER.example/v1/chat/completions",
+  "request_template": {
+    "model": "YOUR-MODEL-NAME",
+    "messages": [
+      {
+        "role": "user",
+        "content": "{{PROMPT}}"
+      }
+    ]
+  },
+  "response_text_path": "choices.0.message.content",
+  "response_version_path": "model",
+  "api_key_env": "AFTERNOON_AUDIT_API_KEY",
+  "timeout_seconds": 30
+}

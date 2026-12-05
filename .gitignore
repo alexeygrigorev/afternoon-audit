@@ -1,0 +1,6 @@
+# runtime output, never commit
+state/
+__pycache__/
+*.pyc
+audit/report-*.md
+!audit/report-template.md
