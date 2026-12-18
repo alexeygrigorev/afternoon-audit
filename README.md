@@ -1,13 +1,13 @@
-# Recovery Check
+# Recoverable Production With Agents
 
 Processes and frameworks that let small teams run agents in production with
 access control per task, access escalation when needed, and verified recovery
 from backups when things go wrong.
 
 **Status: v0.** The first public pieces of the framework, free and open.
-Built for the Mozilla Foundation Fellowship 2027–2028 Letter of Intent
-(deadline Thu 17 Dec 2026, 23:59 Pacific), Track II: Independent Fellow,
-issue area *Sovereign AI, public infrastructure and maintenance*.
+Letter of Intent submitted on 18 Dec 2026 to the Mozilla Foundation
+Fellowship 2027–2028, Track II: Independent Fellow, issue area
+*Sovereign AI, public infrastructure and maintenance*.
 
 ## Why this exists
 
